@@ -1,0 +1,4 @@
+/lib/
+/dados-mom/
+!/target/
+!/target/projeto-final-1.0-*.jar
